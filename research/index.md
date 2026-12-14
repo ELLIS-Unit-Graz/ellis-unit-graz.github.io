@@ -1,27 +1,18 @@
 ---
 title: Research
 nav:
-  order: 1
-  tooltip: Published works
+  order: 2
+  tooltip: Our research topics
 ---
 
-# {% include icon.html icon="fa-solid fa-microscope" %}Research
+# {% include icon.html icon="fa-solid fa-hexagon-nodes" %}Our research topics
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+In our unit we work on a broad range of cutting-edge fundamental research topics to strenghten the development of high-level AI in Europe. We are also highly connected to other researchers and the industry within Graz and Austria.
 
-{% include section.html %}
-
-## Highlighted
-
-{% include citation.html lookup="Open collaborative writing with Manubot" style="rich" %}
+{% include list.html component="card" data="projects" filter="group == 'featured'" style="small" %}
 
 {% include section.html %}
 
-## All
+# {% include icon.html icon="fa-solid fa-newspaper" %}Key publications from our Unit
 
-{% include search-box.html %}
-
-{% include search-info.html %}
-
-{% include list.html data="citations" component="citation" style="rich" %}
+This website is still under construction, a list of key publications from members of the ELLIS Unit Graz will follow. Stay tuned.
