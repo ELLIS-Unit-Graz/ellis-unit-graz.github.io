@@ -1,81 +1,28 @@
 ---
 ---
 
-# ELLIS-Unit-Graz's Website
+# ELLIS Unit Graz 
 
-An engaging 1-3 sentence description of your lab.
+The **ELLIS Unit Graz** at Graz University of Technology [(TU Graz)](https://www.tugraz.at/en/home) advances **foundational machine learning research** in the fields of Brain-inspired ML, Resource-efficient Deep Learning, Human-centred Computing, Trustworthy AI, Visual Computing, and Probabilistic ML. 
+
+Our **mission** is to reinforce Europe's machine learning leadership by 
+- developing an **in-depth understanding** of the contemporary ML
+systems,
+- **creating methods** that are principled, efficient, and practically applicable
+across domains,
+- and **driving innovation** of robust, interpretable and impactful AI
+technologies.
+
+In our unit we focus on **talent development**, foster **interdisciplinary collaboration** through the tight coupling with our [partners](partners), and keep strong connections to industry for **industrial and societal relevance**.
+
+The ELLIS Unit Graz is a member of the [ELSA Network](https://elsa-ai.eu/) and the [ELIAS Virtual Centre of Excellence](https://elias-ai.eu/news/elias-network-expands-virtual-centre-of-excellence-to-advance-sustainable-and-trustworthy-ai-across-europe/).
+
+Explore this website or read more about our unit here: [Discover the Site series: ELLIS Unit Graz](https://ellis.eu/news/ellis-unit-graz-brain-inspired-to-trustworthy-ai).
 
 {% include section.html %}
-
-## Highlights
-
-{% capture text %}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
 {%
-  include button.html
-  link="research"
-  text="See our publications"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
+  include figure.html
+  image="images/ELLIS_Unit_Graz.png"
+  caption="Researchers and research topics at the ELLIS Unit Graz"
 %}
 
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="research"
-  title="Our Research"
-  text=text
-%}
-
-{% capture text %}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
-{%
-  include button.html
-  link="projects"
-  text="Browse our projects"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
-
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="projects"
-  title="Our Projects"
-  flip=true
-  style="bare"
-  text=text
-%}
-
-{% capture text %}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
-{%
-  include button.html
-  link="team"
-  text="Meet our team"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
-
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="team"
-  title="Our Team"
-  text=text
-%}
