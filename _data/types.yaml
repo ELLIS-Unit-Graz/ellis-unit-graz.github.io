@@ -2,9 +2,21 @@
 
 # team member roles
 
-principal-investigator:
-  icon: fa-solid fa-microscope
-  description: Principal Investigator
+director:
+  icon: fa-solid fa-hexagon-nodes
+  description: Director
+
+fellow:
+  icon: fa-solid fa-hexagon-nodes
+  description: ELLIS Fellow
+
+scholar:
+  icon: fa-solid fa-hexagon-nodes
+  description: ELLIS Scholar
+
+member:
+  icon: fa-solid fa-hexagon-nodes
+  description: ELLIS Member
 
 postdoc:
   icon: fa-solid fa-glasses
@@ -12,19 +24,15 @@ postdoc:
 
 phd:
   icon: fa-solid fa-graduation-cap
-  description: PhD Student
+  description: PhD Candidate
 
 undergrad:
   icon: fa-solid fa-user-graduate
   description: Undergraduate Student
 
-programmer:
-  icon: fa-solid fa-code
-  description: Programmer
-
-mascot:
-  icon: fa-solid fa-dog
-  description: Mascot
+coordinator:
+  icon: fa-solid fa-arrows-to-circle
+  description: Coordinator
 
 # general
 
@@ -124,7 +132,7 @@ linkedin:
   icon: fa-brands fa-linkedin
   text: LinkedIn
   tooltip: LinkedIn
-  link: https://www.linkedin.com/in/$VALUE
+  link: https://www.linkedin.com/$VALUE
 
 # alerts
 

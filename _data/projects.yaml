@@ -1,47 +1,85 @@
-- title: Cool Dataset
-  subtitle: a subtitle
+- title: GraML
+  subtitle: Graz Research Center for Machine Learning
+  image: images/GraML_logo.jpg
+  link: https://www.tugraz.at/en/research/research-at-tu-graz/research-centers/graz-center-for-machine-learning/
+  description: In order to promote the recognition of AI and ML as the most important tools for the future, TU Graz has established the Graz Center for Machine Learning. We support the further development of Machine Learning with interdisciplinary research, whether this support enables us to draw efficient and meaningful conclusions from Big Data, to identify the best combination of materials, or to make the systems themselves just a bit smarter.
+  repo: 
+  tags:
+
+- title: Bilateral AI
+  subtitle: Cluster of Excellence of the Austrian Science Fund (FWF)
+  image: images/BilAI_logo.png
+  link: https://www.bilateral-ai.net/home
+  description: The Austrian-wide Cluster of Excellence “Bilateral AI” aims at lifting artificial intelligence (AI) to the next level. It will combine two of the most important types of AI which have been developed separately so far, symbolic and sub-symbolic AI. This integration, resulting in a Broad AI, is intended to mirror something that humans do naturally, the simultaneous use of cognition and reasoning skills.
+  repo: 
+  tags:
+
+- title: ELSA
+  subtitle: European Lighthouse on Secure and Safe AI
+  image: images/ELSA.png
+  link: https://elsa-ai.eu/
+  description: ELSA is a growing network of excellence that spearheads efforts in foundational safe and secure AI methodology research. ELSA builds on and extends the internationally recognized and excellently positioned ELLIS (European Laboratory for Learning and Intelligent Systems) network of excellence.
+  repo: 
+  tags:
+
+- title: ELIAS
+  subtitle: European Lighthouse of AI for Sustainability
+  image: images/elias_logo.png
+  link: https://elias-ai.eu/
+  description: ELIAS is a Network of Excellence connecting researchers in academia with practitioners in the industry to differentiate Europe as a region where AI research builds towards a sustainable long-term future for our planet, contributes to a cohesive society, and respects individual preferences and rights.
+  repo: 
+  tags:
+
+- title: Brain-inspired Machine Learning
+  subtitle:
   group: featured
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+  image: images/1.png
+  link: research/braininspiredML
+  description: 
+  repo:
   tags:
-    - resource
 
-- title: Cool Package
-  subtitle: a subtitle
+- title: Resource-efficient Deep Learning
+  subtitle:
   group: featured
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  image: images/2.png
+  link: research/resourceefficientDL
+  description: 
   repo: greenelab/lab-website-template
   tags:
-    - resource
 
-- title: Cool Tutorial
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+- title: Human-centred Computing
+  subtitle:
+  group: featured
+  image: images/3.png
+  link: research/humancentredcomputing
+  description: 
   repo: greenelab/lab-website-template
   tags:
-    - resource
-    - publication
 
-- title: Cool Web App
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+- title: Trustworthy AI
+  subtitle:
+  group: featured
+  image: images/4.png
+  link: research/trustworthyAI
+  description: 
   repo: greenelab/lab-website-template
   tags:
-    - software
 
-- title: Cool Web Server
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+- title: Visual Computing
+  subtitle:
+  group: featured
+  image: images/5.png
+  link: research/visualcomputing
+  description: 
   repo: greenelab/lab-website-template
   tags:
-    - software
+
+- title: Probabilistic Machine Learning
+  subtitle:
+  group: featured
+  image: images/6.png
+  link: research/probabilisticML
+  description: 
+  repo: greenelab/lab-website-template
+  tags:
