@@ -1,6 +1,6 @@
 ---
 name: Andreas Zingerle
-image: images/zingerle1.jpg
+image: images/zingerle.png
 role: coordinator
 description: Coordinator
 affiliation:
