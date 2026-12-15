@@ -8,8 +8,8 @@ aliases:
   - A. Zingerle
   - A Zingerle
 links:
-  - home-page: https://online.tugraz.at/tug_online/visitenkarte.show_vcard?pPersonenGruppe=3&pPersonenId=B4B69F8DB739ED4D
-  - orcid: [0000-0001-8713-9213](https://orcid.org/0000-0003-1061-3233)
+    home-page: https://online.tugraz.at/tug_online/visitenkarte.show_vcard?pPersonenGruppe=3&pPersonenId=B4B69F8DB739ED4D
+    orcid: 0000-0003-1061-3233
 ---
 
 Andreas Zingerle works at the [Institute for Machine Learning and Neural Computation](https://www.tugraz.at/institute/iml/home) as a Project Coordinator for different AI Projects. 
