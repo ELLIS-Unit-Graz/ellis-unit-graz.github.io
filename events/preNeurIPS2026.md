@@ -45,7 +45,7 @@ Wenwu Tang | A First Step Has Best Restores Lost Diversity in Diffusion Model Di
 
 # Pictures
 © Andreas Zingerle
-```liquid
+
 {% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-01(c)Zingerle.jpg" width="100%" %}
 {% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-02(c)Zingerle.jpg" width="100%" %}
 {% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-03(c)Zingerle.jpg" width="100%" %}
@@ -58,4 +58,3 @@ Wenwu Tang | A First Step Has Best Restores Lost Diversity in Diffusion Model Di
 {% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-10(c)Zingerle.jpg" width="100%" %}
 {% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-11(c)Zingerle.jpg" width="100%" %}
 {% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-12(c)Zingerle.jpg" width="100%" %}
-```
