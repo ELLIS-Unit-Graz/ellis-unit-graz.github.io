@@ -8,9 +8,9 @@ redirect_from:
 
 {% include figure.html image="images/2026cookies.png" width="400px" %}
 
-On December 10, 2026, the ELLIS Sites NeurIPS Fest 2026 met the mini-conference Cookies with [(GraML)](https://www.tugraz.at/en/research/research-at-tu-graz/research-centers/graz-center-for-machine-learning/) at TU Graz. The program features lightning talks on “AI for Science,” followed by a poster session designed as a relaxed opportunity to exchange ideas with PhD students, connect, and collaborate over cookies.
+On December 10, 2026, the **ELLIS Sites NeurIPS Fest 2026** met the mini-conference **Cookies with [(GraML)](https://www.tugraz.at/en/research/research-at-tu-graz/research-centers/graz-center-for-machine-learning/)** at TU Graz. The program features **lightning talks** on **“AI for Science,”** followed by a **poster session** designed as a relaxed opportunity to exchange ideas with PhD students, connect, and collaborate over cookies.
 
-# Talks on “AI for Science”
+# Lightning talks on “AI for Science”
 
 **Time**|**Speaker**|**Topic**  
 :--------|:-----------|:-----------  
@@ -45,7 +45,7 @@ Wenwu Tang | A First Step Has Best Restores Lost Diversity in Diffusion Model Di
 
 # Pictures
 © Andreas Zingerle
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession1.jpg" width="400px" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession1.jpg" width="80%" %}
 {% include figure.html image="images/Postersession2026/postersession2.jpg" width="400px" %}
 {% include figure.html image="images/Postersession2026/postersession3.jpg" width="400px" %}
 {% include figure.html image="images/Postersession2026/postersession4.jpg" width="400px" %}
