@@ -45,15 +45,17 @@ Wenwu Tang | A First Step Has Best Restores Lost Diversity in Diffusion Model Di
 
 # Pictures
 © Andreas Zingerle
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession1.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession2.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession3.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession4.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession5.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession6.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession7.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession8.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession9.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession10.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession11.jpg" width="100%" %}
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession12.jpg" width="100%" %}
+```liquid
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-01(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-02(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-03(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-04(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-05(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-06(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-07(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-08(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-09(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-10(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-11(c)Zingerle.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/preNeurIPS2026-12(c)Zingerle.jpg" width="100%" %}
+```
