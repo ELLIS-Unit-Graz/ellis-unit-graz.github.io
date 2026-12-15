@@ -6,7 +6,7 @@ redirect_from:
 
 # Cookies with GraML & ELLIS Sites NeurIPS Fest 2026
 
-{% include figure.html image="images/2026cookies.png" width="400px" %}
+{% include figure.html image="images/2026cookies.png" width="100%" %}
 
 On December 10, 2026, the **ELLIS Sites NeurIPS Fest 2026** met the mini-conference **Cookies with [(GraML)](https://www.tugraz.at/en/research/research-at-tu-graz/research-centers/graz-center-for-machine-learning/)** at TU Graz. The program features **lightning talks** on **“AI for Science,”** followed by a **poster session** designed as a relaxed opportunity to exchange ideas with PhD students, connect, and collaborate over cookies.
 
@@ -45,15 +45,15 @@ Wenwu Tang | A First Step Has Best Restores Lost Diversity in Diffusion Model Di
 
 # Pictures
 © Andreas Zingerle
-{% include figure.html image="images/Postersession-preNeurIPS2026/postersession1.jpg" width="80%" %}
-{% include figure.html image="images/Postersession2026/postersession2.jpg" width="400px" %}
-{% include figure.html image="images/Postersession2026/postersession3.jpg" width="400px" %}
-{% include figure.html image="images/Postersession2026/postersession4.jpg" width="400px" %}
-{% include figure.html image="images/Postersession2026/postersession5.jpg" width="400px" %}
-{% include figure.html image="images/Postersession2026/postersession6.jpg" width="400px" %}
-{% include figure.html image="images/Postersession2026/postersession7.jpg" width="400px" %}
-{% include figure.html image="images/Postersession2026/postersession8.jpg" width="400px" %}
-{% include figure.html image="images/Postersession2026/postersession9.jpg" width="400px" %}
-{% include figure.html image="images/Postersession2026/postersession10.jpg" width="400px" %}
-{% include figure.html image="images/Postersession2026/postersession11.jpg" width="400px" %}
-{% include figure.html image="images/Postersession2026/postersession12.jpg" width="400px" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession1.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession2.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession3.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession4.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession5.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession6.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession7.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession8.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession9.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession10.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession11.jpg" width="100%" %}
+{% include figure.html image="images/Postersession-preNeurIPS2026/postersession12.jpg" width="100%" %}
