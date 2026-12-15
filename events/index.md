@@ -11,14 +11,12 @@ nav:
 
 {% capture text %}
 
-On **December 10, 2026**, the **ELLIS Sites NeurIPS Fest 2026** meets the mini-conference **Cookies with GraML**. Expect several lightning talks on **"AI for Science"** followed by a **poster session** with ample time to celebrate, connect, collaborate (and eat cookies).
-
-Registration and poster submission are possible until **November 25, 2026**.
+On **December 10, 2026**, the **ELLIS Sites NeurIPS Fest 2026** met the mini-conference **Cookies with GraML** at TU Graz. The program features lightning talks on **“AI for Science”**, followed by a poster session designed as a relaxed opportunity to exchange ideas with PhD students, connect, and collaborate over cookies.
 
 {%
   include button.html
-  link="https://cloud.tugraz.at/index.php/apps/forms/s/e5a2gQ5cRNfFP4BTz3XJzEnW"
-  text="Register now"
+  link="events/preNeurIPS2026"
+  text="More info"
   icon="fa-solid fa-arrow-right"
   flip=true
   style="bare"
